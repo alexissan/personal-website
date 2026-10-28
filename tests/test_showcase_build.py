@@ -42,47 +42,37 @@ class ShowcaseBuildTests(unittest.TestCase):
             html = (ROOT / relative).read_text()
             self.assertEqual(html.count('class="stage-control"'), 6)
 
-    def test_homepages_link_to_the_matching_showcase(self):
-        spanish_home = (ROOT / "index.html").read_text()
-        english_home = (ROOT / "en/index.html").read_text()
-        spanish_showcase = (ROOT / "showcase/index.html").read_text()
-        english_showcase = (ROOT / "en/showcase/index.html").read_text()
-        self.assertIn('href="/showcase/"', spanish_home)
-        self.assertIn('href="/en/showcase/"', english_home)
-        self.assertIn('href="/showcase/mesa-clara/"', spanish_home)
-        self.assertIn('href="/en/showcase/mesa-clara/"', english_home)
-        self.assertIn('href="/showcase/ladera-norte/"', spanish_home)
-        self.assertIn('href="/en/showcase/ladera-norte/"', english_home)
-        self.assertIn('href="/showcase/cerrajeria-faro/"', spanish_home)
-        self.assertIn('href="/en/showcase/cerrajeria-faro/"', english_home)
-        self.assertIn('href="/showcase/nexo-mantenimiento/"', spanish_showcase)
-        self.assertIn('href="/en/showcase/nexo-maintenance/"', english_showcase)
-        self.assertIn('href="/showcase/mesa-clara/"', spanish_showcase)
-        self.assertIn('href="/en/showcase/mesa-clara/"', english_showcase)
-        self.assertIn('href="/showcase/ladera-norte/"', spanish_showcase)
-        self.assertIn('href="/en/showcase/ladera-norte/"', english_showcase)
-        self.assertIn('href="/showcase/cerrajeria-faro/"', spanish_showcase)
-        self.assertIn('href="/en/showcase/cerrajeria-faro/"', english_showcase)
-
-    def test_showcase_is_second_in_navigation(self):
-        spanish = (ROOT / "index.html").read_text()
-        english = (ROOT / "en/index.html").read_text()
-        self.assertLess(spanish.index('href="#solutions"'), spanish.index('href="/showcase/"'))
-        self.assertLess(spanish.index('href="/showcase/"'), spanish.index('href="#studio"'))
-        self.assertLess(english.index('href="#solutions"'), english.index('href="/en/showcase/"'))
-        self.assertLess(english.index('href="/en/showcase/"'), english.index('href="#studio"'))
+    def test_personal_home_and_contracting_routes(self):
+        for home, work, language, showcase in [
+            ('index.html', 'work/index.html', 'en', '/en/showcase/'),
+            ('es/index.html', 'es/work/index.html', 'es', '/showcase/'),
+        ]:
+            page = (ROOT / home).read_text()
+            contracting = (ROOT / work).read_text()
+            self.assertIn(f'<html lang="{language}">', page)
+            self.assertIn(f'href="/{work.removesuffix("index.html")}"', page)
+            self.assertIn('id="writing"', page)
+            self.assertNotIn('id="solutions"', page)
+            self.assertNotIn('data-showcase', page)
+            for slug in ['mesa-clara', 'ladera-norte', 'cerrajeria-faro']:
+                self.assertIn(f'href="{showcase}{slug}/"', contracting)
+            self.assertIn('mailto:alexis.santos.perez@gmail.com', contracting)
+        english = (ROOT / 'index.html').read_text()
+        self.assertIn('hreflang="x-default" href="https://alexissantos.dev/"', english)
+        self.assertIn('href="/es/" lang="es"', english)
+        self.assertEqual(english, (ROOT / 'en/index.html').read_text())
 
     def test_grow_book_is_published_and_linked(self):
-        spanish = (ROOT / "index.html").read_text()
+        spanish = (ROOT / "es/index.html").read_text()
         english = (ROOT / "en/index.html").read_text()
         book = (ROOT / "grow/index.html").read_text()
         ignored_assets = (ROOT / ".assetsignore").read_text().splitlines()
         sitemap = (ROOT / "sitemap.xml").read_text()
 
-        self.assertGreaterEqual(spanish.count('href="/grow/"'), 3)
-        self.assertGreaterEqual(english.count('href="/grow/"'), 3)
-        self.assertIn('class="about-book" href="/grow/"', spanish)
-        self.assertIn('class="about-book" href="/grow/"', english)
+        self.assertGreaterEqual(spanish.count('href="/grow/"'), 2)
+        self.assertGreaterEqual(english.count('href="/grow/"'), 2)
+        self.assertIn('id="book"', spanish)
+        self.assertIn('id="book"', english)
         self.assertNotIn("grow", ignored_assets)
         self.assertIn("Build It. Then Grow It.", book)
         self.assertEqual(book.count('class="part-divider"'), 6)

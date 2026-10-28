@@ -4,36 +4,16 @@ import json
 
 ROOT = Path(__file__).resolve().parents[1]
 COPY = {
-'es': {
- 'title':'AlexisSantos.dev — Integración de IA y software a medida', 'description':'Consultoría, integración de inteligencia artificial y software a medida para automatizar procesos reales en empresas y negocios.',
- 'nav':['Soluciones','Sobre mí','Hablemos'], 'skip':'Ir al contenido', 'menu':'Menú',
- 'hero':'Integro la IA<br>en tu negocio.', 'intro':'Estudio cómo trabajas y construyo una solución a medida: automatización, asistentes, validaciones, informes o software conectado a tus herramientas.', 'cta':'Cuéntame qué quieres mejorar', 'explore':'Ver soluciones', 'location':'Consultoría y desarrollo · Entre Tenerife y Londres',
- 'services':'IA que encaja<br>en tu trabajo.', 'serviceintro':'No empiezo con una herramienta. Empiezo con el proceso que te quita tiempo, genera errores o limita tu negocio.',
- 'serviceitems': [('Automatización de procesos','Facturas, documentos, informes y tareas repetitivas que hoy dependen de copiar, revisar y volver a comprobar.','Extracción de datos · Reglas · Validaciones'),('Herramientas inteligentes','Asistentes y agentes que consultan tu información, preparan respuestas y ayudan a tomar decisiones con control humano.','Asistentes internos · Búsqueda · Agentes'),('Software conectado','Cuando hace falta una interfaz, construyo la web o aplicación y la conecto con tus sistemas, datos y servicios de IA.','Aplicaciones web · iOS · Integraciones')],
- 'demo':'De una factura<br>a un proceso automático.', 'demointro':'La IA puede leer el documento, extraer los datos, comprobarlos con tus reglas y dejar el resultado preparado para revisión.', 'soon':'Ejemplo de solución', 'democopy':'La solución se integra con las herramientas que ya usas. Los casos dudosos los revisa una persona; lo repetitivo ocurre solo.',
- 'flow':['Documento','IA','Reglas','Revisión','Resultado'],
- 'process':'Entender. Construir.<br>Integrar.', 'steps':[('Entender el proceso','Veo cómo trabajas hoy, dónde se pierde tiempo y qué decisiones necesitan seguir en manos de una persona.'),('Construir la solución','Creo un primer flujo real con tus documentos, reglas y herramientas. Lo pruebas antes de ampliar el alcance.'),('Integrar y acompañar','Conecto la solución, mido el resultado y la ajusto cuando cambian tus necesidades o tu forma de trabajar.')],
- 'about':'Consultoría directa.<br>Ejecución real.', 'abouttext':'Soy Alexis Santos, ingeniero de software y creador de productos. He trabajado como Staff iOS Engineer y Engineering Manager, construyendo sistemas y equipos alrededor de problemas complejos.', 'abouttext2':'Analizo el proceso, diseño la solución y desarrollo el software. Hablarás con la misma persona desde la primera conversación hasta la integración.', 'abouttag':'Alexis Santos / Tenerife · London', 'booklabel':'Mi libro', 'bookdesc':'Una guía práctica para elegir, construir, lanzar y hacer crecer una app de Apple como desarrollador independiente.', 'bookcta':'Leer el libro',
- 'articles':'Ideas desde el taller.', 'articleintro':'Lo que aprendo construyendo productos, trabajando con IA y llevando ideas a la práctica.', 'allarticles':'Todos los artículos', 'english':'Artículo en inglés',
- 'contact':'¿Qué proceso<br>te quita tiempo?', 'contactintro':'Descríbeme el trabajo repetitivo, lento o difícil de controlar. No necesitas saber qué tecnología hace falta.', 'name':'Tu nombre', 'business':'Empresa o actividad', 'need':'¿Qué proceso quieres mejorar?', 'placeholder':'Por ejemplo: recibimos facturas por email, copiamos los datos y revisamos cada documento a mano antes de registrarlo.', 'send':'Preparar consulta', 'emailnote':'Se abrirá tu aplicación de correo con la consulta preparada. Tú decides cuándo enviarla.', 'direct':'O escríbeme directamente', 'status':'Tu consulta está preparada. Si no se ha abierto tu correo, usa el enlace de email de al lado.', 'required':'Nombre y mensaje son obligatorios.', 'footer':'IA integrada. Software a medida.', 'back':'Volver arriba', 'privacy':'Este formulario no envía ni almacena tus datos en la web.',
- 'subject':'Un proceso que quiero mejorar', 'emailbody':['Hola Alexis,','Soy','Mi empresa o actividad es','El proceso que quiero mejorar es:'],
-},
-'en': {
- 'title':'AlexisSantos.dev — AI integration and custom software', 'description':'AI integration, consulting and custom software that automates real processes for companies and independent businesses.',
- 'nav':['Solutions','About','Let’s talk'], 'skip':'Skip to content', 'menu':'Menu',
- 'hero':'AI, integrated<br>into your business.', 'intro':'I study how you work and build the right solution: automation, assistants, validation, reporting or software connected to your existing tools.', 'cta':'Tell me what you want to improve', 'explore':'See the solutions', 'location':'Consulting and development · Between Tenerife and London',
- 'services':'AI that fits<br>the way you work.', 'serviceintro':'I do not start with a tool. I start with the process that wastes time, causes errors or limits the business.',
- 'serviceitems':[('Process automation','Invoices, documents, reports and repetitive tasks that currently depend on copying, reviewing and checking again.','Data extraction · Rules · Validation'),('Intelligent tools','Assistants and agents that work with your information, prepare answers and support decisions with human oversight.','Internal assistants · Search · Agents'),('Connected software','When the solution needs an interface, I build the website or app and connect it to your systems, data and AI services.','Web applications · iOS · Integrations')],
- 'demo':'From an invoice<br>to an automated process.', 'demointro':'AI can read the document, extract the data, check it against your rules and prepare the result for review.', 'soon':'Solution example', 'democopy':'The solution connects to the tools you already use. A person reviews uncertain cases; the repetitive work happens automatically.',
- 'flow':['Document','AI','Rules','Review','Result'],
- 'process':'Understand. Build.<br>Integrate.', 'steps':[('Understand the process','I look at how the work happens today, where time is lost and which decisions must remain with a person.'),('Build the solution','I create a working first flow using your documents, rules and tools. You test it before the scope grows.'),('Integrate and support','I connect the solution, measure the result and adjust it as your needs and working methods change.')],
- 'about':'Direct consulting.<br>Real execution.', 'abouttext':'I’m Alexis Santos, a software engineer and product maker. I’ve worked as a Staff iOS Engineer and Engineering Manager, building systems and teams around complex problems.', 'abouttext2':'I analyse the process, design the solution and build the software. You work with the same person from the first conversation through integration.', 'abouttag':'Alexis Santos / Tenerife · London', 'booklabel':'My book', 'bookdesc':'A practical guide to choosing, building, launching and growing an Apple app as an independent developer.', 'bookcta':'Read the book',
- 'articles':'Notes from the studio.', 'articleintro':'What I learn building products, working with AI and turning ideas into something real.', 'allarticles':'All articles', 'english':'Article in English',
- 'contact':'Which process<br>is costing you time?', 'contactintro':'Describe the repetitive, slow or difficult-to-control work. You do not need to know which technology it requires.', 'name':'Your name', 'business':'Company or activity', 'need':'Which process do you want to improve?', 'placeholder':'For example: invoices arrive by email, we copy the data and check each document manually before recording it.', 'send':'Prepare enquiry', 'emailnote':'This opens your email app with the enquiry prepared. You choose when to send it.', 'direct':'Or email me directly', 'status':'Your enquiry is ready. If your email app did not open, use the email link alongside the form.', 'required':'Name and message are required.', 'footer':'Integrated AI. Custom software.', 'back':'Back to top', 'privacy':'This form does not send or store your data on this website.',
- 'subject':'A process I want to improve', 'emailbody':['Hi Alexis,','My name is','My company or activity is','The process I want to improve is:'],
-}}
+    'es': {
+        'skip': 'Ir al contenido',
+        'articleintro': 'Lo que aprendo construyendo productos, trabajando con IA y llevando ideas a la práctica.',
+    },
+    'en': {
+        'skip': 'Skip to content',
+        'articleintro': 'What I learn building products, working with AI and turning ideas into something real.',
+    },
+}
 ARROW='<span aria-hidden="true">↗</span>'
-ICONS=['<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>','<path d="m12 2 3 7 7 3-7 3-3 7-3-7-7-3 7-3Z"/>','<circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="m7.3 10.9 9.4-3.8M7.3 13.1l9.4 3.8"/>']
 SHOWCASE = {
     'es': {
         'label': 'Caso ficticio',
@@ -262,7 +242,7 @@ CONTRACTOR = {
 
 
 def shared_head(lang, title, description, canonical, alternate, image='/assets/showcase/nexo/field-service.webp'):
-    return f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)} — AlexisSantos.dev</title><meta name="description" content="{escape(description, quote=True)}"><link rel="canonical" href="https://alexissantos.dev{canonical}"><link rel="alternate" hreflang="es" href="https://alexissantos.dev{canonical if lang == 'es' else alternate}"><link rel="alternate" hreflang="en" href="https://alexissantos.dev{alternate if lang == 'es' else canonical}"><link rel="alternate" hreflang="x-default" href="https://alexissantos.dev{canonical if lang == 'es' else alternate}"><meta property="og:site_name" content="AlexisSantos.dev"><meta property="og:locale" content="{'es_ES' if lang == 'es' else 'en_GB'}"><meta property="og:title" content="{escape(title, quote=True)}"><meta property="og:description" content="{escape(description, quote=True)}"><meta property="og:type" content="website"><meta property="og:url" content="https://alexissantos.dev{canonical}"><meta property="og:image" content="https://alexissantos.dev{image}"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#f5f6f8"><link rel="icon" href="/assets/studio/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/studio/studio.css"><link rel="stylesheet" href="/assets/showcase/showcase.css"><script src="/assets/studio/studio.js" defer></script><script src="/assets/showcase/showcase.js" defer></script></head>'''
+    return f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)} — AlexisSantos.dev</title><meta name="description" content="{escape(description, quote=True)}"><link rel="canonical" href="https://alexissantos.dev{canonical}"><link rel="alternate" hreflang="es" href="https://alexissantos.dev{canonical if lang == 'es' else alternate}"><link rel="alternate" hreflang="en" href="https://alexissantos.dev{alternate if lang == 'es' else canonical}"><link rel="alternate" hreflang="x-default" href="https://alexissantos.dev{alternate if lang == 'es' else canonical}"><meta property="og:site_name" content="AlexisSantos.dev"><meta property="og:locale" content="{'es_ES' if lang == 'es' else 'en_GB'}"><meta property="og:title" content="{escape(title, quote=True)}"><meta property="og:description" content="{escape(description, quote=True)}"><meta property="og:type" content="website"><meta property="og:url" content="https://alexissantos.dev{canonical}"><meta property="og:image" content="https://alexissantos.dev{image}"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#f5f6f8"><link rel="icon" href="/assets/studio/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/studio/studio.css"><link rel="stylesheet" href="/assets/studio/personal.css"><link rel="stylesheet" href="/assets/showcase/showcase.css"><script src="/assets/studio/studio.js" defer></script><script src="/assets/showcase/showcase.js" defer></script></head>'''
 
 
 def interface_layers(lang):
@@ -359,8 +339,8 @@ def contractor_product_mockup(lang):
 
 
 def showcase_shell_parts(lang, es_href, en_href):
-    home_path = 'index.html' if lang == 'es' else 'en/index.html'
-    home_url = '/' if lang == 'es' else '/en/'
+    home_path = 'es/index.html' if lang == 'es' else 'en/index.html'
+    home_url = '/es/' if lang == 'es' else '/'
     home = (ROOT / home_path).read_text()
     import re
     header = re.search(r'<header class="header wrap">.*?</header>', home, re.S).group(0).replace('href="#', f'href="{home_url}#')
@@ -392,7 +372,7 @@ def build_nexo_page(lang):
     canonical = '/showcase/nexo-mantenimiento/' if es else '/en/showcase/nexo-maintenance/'
     alternate = '/en/showcase/nexo-maintenance/' if es else '/showcase/nexo-mantenimiento/'
     index_url = '/showcase/' if es else '/en/showcase/'
-    contact_url = '/#contact' if es else '/en/#contact'
+    contact_url = '/es/work/' if es else '/work/'
     header, footer = showcase_shell_parts(lang, '/showcase/nexo-mantenimiento/', '/en/showcase/nexo-maintenance/')
     head = shared_head(lang, s['case_name'], s['case_intro'], canonical, alternate)
     results = ''.join(f'<li><span>0{i}</span>{item}</li>' for i, item in enumerate(s['result_items'], 1))
@@ -405,7 +385,7 @@ def build_restaurant_page(lang):
     canonical = '/showcase/mesa-clara/' if es else '/en/showcase/mesa-clara/'
     alternate = '/en/showcase/mesa-clara/' if es else '/showcase/mesa-clara/'
     index_url = '/showcase/' if es else '/en/showcase/'
-    contact_url = '/#contact' if es else '/en/#contact'
+    contact_url = '/es/work/' if es else '/work/'
     header, footer = showcase_shell_parts(lang, '/showcase/mesa-clara/', '/en/showcase/mesa-clara/')
     head = shared_head(lang, s['name'], s['intro'], canonical, alternate, '/assets/showcase/mesa-clara/restaurant.webp')
     results = ''.join(f'<li><span>0{i}</span>{item}</li>' for i, item in enumerate(s['result_items'], 1))
@@ -418,7 +398,7 @@ def build_invoice_page(lang):
     canonical = '/showcase/ladera-norte/' if es else '/en/showcase/ladera-norte/'
     alternate = '/en/showcase/ladera-norte/' if es else '/showcase/ladera-norte/'
     index_url = '/showcase/' if es else '/en/showcase/'
-    contact_url = '/#contact' if es else '/en/#contact'
+    contact_url = '/es/work/' if es else '/work/'
     header, footer = showcase_shell_parts(lang, '/showcase/ladera-norte/', '/en/showcase/ladera-norte/')
     head = shared_head(lang, s['name'], s['intro'], canonical, alternate, '/assets/showcase/ladera-norte/finance-desk.webp')
     results = ''.join(f'<li><span>0{i}</span>{item}</li>' for i, item in enumerate(s['result_items'], 1))
@@ -429,46 +409,13 @@ def build_contractor_page(lang):
     s = CONTRACTOR[lang]; es = lang == 'es'
     canonical = '/showcase/cerrajeria-faro/' if es else '/en/showcase/cerrajeria-faro/'
     alternate = '/en/showcase/cerrajeria-faro/' if es else '/showcase/cerrajeria-faro/'
-    index_url = '/showcase/' if es else '/en/showcase/'; contact_url = '/#contact' if es else '/en/#contact'
+    index_url = '/showcase/' if es else '/en/showcase/'; contact_url = '/es/work/' if es else '/work/'
     header, footer = showcase_shell_parts(lang, '/showcase/cerrajeria-faro/', '/en/showcase/cerrajeria-faro/')
     head = shared_head(lang, s['name'], s['intro'], canonical, alternate, '/assets/showcase/cerrajeria-faro/door-assessment.webp')
     results = ''.join(f'<li><span>0{i}</span>{item}</li>' for i, item in enumerate(s['result_items'], 1))
     return f'''{head}<body id="top"><a class="skip" href="#main">{COPY[lang]['skip']}</a>{header}<main id="main" class="showcase-page contractor-case"><section class="case-hero wrap"><a class="case-back" href="{index_url}">← {'Todas las demostraciones' if es else 'All showcase cases'}</a><div class="case-heading"><div><span class="fictional-label">{s['label']}</span><span>{s['eyebrow']}</span></div><h1>{s['name']}</h1><p>{s['title']} {s['intro']}</p></div></section><section class="wrap case-demo">{contractor_mosaic(lang, 'case')}</section><section class="case-explainer wrap"><div><span class="showcase-kicker">{'EL FLUJO' if es else 'THE WORKFLOW'}</span><h2>{s['how']}</h2></div><p>{s['how_intro']}</p></section>{contractor_product_mockup(lang)}<section class="before-after wrap"><article><span>01 / {s['before'].upper()}</span><h3>{s['before']}</h3><p>{s['before_text']}</p></article><article><span>02 / {s['after'].upper()}</span><h3>{s['after']}</h3><p>{s['after_text']}</p></article></section><section class="case-results"><div class="wrap"><div><span class="showcase-kicker">{'RESULTADO' if es else 'OUTCOME'}</span><h2>{'Lo que cambia' if es else 'What changes'}.</h2></div><ol>{results}</ol></div></section><section class="case-cta wrap"><h2>{'¿Preparar presupuestos te roba las tardes?' if es else 'Do quotes consume your evenings?'}</h2><div><p>{'Conecto la visita, tu catálogo y tus reglas de precio sin quitarte la decisión final.' if es else 'I connect the site visit, your catalogue and pricing rules while keeping the final decision with you.'}</p><a class="button" href="{contact_url}">{'Cuéntame cómo presupuestas' if es else 'Tell me how you quote'} {ARROW}</a></div></section></main>{footer}</body></html>'''
-for lang,t in COPY.items():
- url='/' if lang=='es' else '/en/'
- locale,alt_locale=('es_ES','en_GB') if lang=='es' else ('en_GB','es_ES')
- share=f'https://alexissantos.dev/assets/studio/og-{lang}.jpg'
- nav=f'<a href="#solutions">{t["nav"][0]}</a><a href="{'/showcase/' if lang=='es' else '/en/showcase/'}">{SHOWCASE[lang]['nav']}</a>'
- nav+=f'<a href="#studio">{t["nav"][1]}</a>'
- nav+=f'<a href="{'/articles/' if lang=='es' else '/en/articles/'}">{'Artículos' if lang=='es' else 'Articles'}</a>'
- nav+=f'<a href="/grow/">{'Libro' if lang=='es' else 'Book'}</a>'
- services=''.join(f'<article><svg viewBox="0 0 24 24" aria-hidden="true">{ICONS[i]}</svg><h3>{name}</h3><p>{desc}</p><small>{tags}</small></article>' for i,(name,desc,tags) in enumerate(t['serviceitems']))
- steps=''.join(f'<li><span class="step-number">0{i+1}</span><h3>{name}</h3><p>{desc}</p></li>' for i,(name,desc) in enumerate(t['steps']))
- flow=''.join(f'<li>{item}</li>' for item in t['flow'])
- html=f'''<!doctype html>
-<html lang="{lang}">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{t['title']}</title><meta name="description" content="{t['description']}">
-<link rel="canonical" href="https://alexissantos.dev{url}"><link rel="alternate" hreflang="es" href="https://alexissantos.dev/"><link rel="alternate" hreflang="en" href="https://alexissantos.dev/en/"><link rel="alternate" hreflang="x-default" href="https://alexissantos.dev/">
-<meta property="og:site_name" content="AlexisSantos.dev"><meta property="og:locale" content="{locale}"><meta property="og:locale:alternate" content="{alt_locale}"><meta property="og:title" content="{t['title']}"><meta property="og:description" content="{t['description']}"><meta property="og:type" content="website"><meta property="og:url" content="https://alexissantos.dev{url}"><meta property="og:image" content="{share}"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="AlexisSantos.dev — {t['footer']}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{t['title']}"><meta name="twitter:description" content="{t['description']}"><meta name="twitter:image" content="{share}"><meta name="twitter:image:alt" content="AlexisSantos.dev — {t['footer']}"><meta name="twitter:creator" content="@deepfirstsearch"><meta name="theme-color" content="#f5f6f8">
-<link rel="icon" href="/assets/studio/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/studio/studio.css"><link rel="stylesheet" href="/assets/showcase/showcase.css"><script src="/assets/studio/studio.js" defer></script><script src="/assets/showcase/showcase.js" defer></script>
-</head>
-<body id="top"><a class="skip" href="#main">{t['skip']}</a>
-<header class="header wrap"><a class="wordmark" href="{url}" aria-label="AlexisSantos.dev"><img src="/assets/studio/logo.svg" alt="AlexisSantos.dev" width="645" height="82"></a><nav class="desktop-nav" aria-label="{'Principal' if lang=='es' else 'Main'}">{nav}</nav><div class="header-actions"><div class="languages" aria-label="{'Idioma' if lang=='es' else 'Language'}"><a href="/" lang="es" aria-label="Español" {'aria-current="page"' if lang=='es' else ''}>ES</a><span>/</span><a href="/en/" lang="en" aria-label="English" {'aria-current="page"' if lang=='en' else ''}>EN</a></div><a class="button small header-cta" href="#contact">{t['nav'][2]}</a><button class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav">{t['menu']} <span aria-hidden="true">＋</span></button></div><nav id="mobile-nav" hidden>{nav}<a href="#contact">{t['nav'][2]}</a></nav></header>
-<main id="main"><section class="hero"><div class="hero-inner wrap"><div class="hero-copy"><h1>{t['hero']}</h1><p>{t['intro']}</p><div class="hero-actions"><a class="button" href="#contact">{t['cta']} {ARROW}</a><a class="text-link" href="#solutions">{t['explore']} {ARROW}</a></div></div><img class="hero-art" src="/assets/studio/hero.jpg" alt="" width="1536" height="1024" fetchpriority="high"><p class="hero-foot">{t['location']}</p></div></section>
-<section id="solutions" class="section wrap services"><div class="section-head"><h2>{t['services']}</h2><p>{t['serviceintro']}</p></div><div class="service-grid">{services}</div></section>
-<section class="demo-section"><div class="wrap demo-inner"><div><span class="status-pill"><span></span>{t['soon']}</span><h2>{t['demo']}</h2><p>{t['demointro']}</p></div><div class="demo-note"><ol class="integration-flow">{flow}</ol><p>{t['democopy']}</p><a class="text-link" href="#contact">{t['cta']} {ARROW}</a></div></div></section>
-<section class="section wrap process"><h2>{t['process']}</h2><ol>{steps}</ol></section>
-<section id="showcase" class="section wrap home-showcase"><div class="section-head showcase-home-head"><div><span class="fictional-label">{SHOWCASE[lang]['label']}</span><h2>{SHOWCASE[lang]['home_title']}</h2></div><div><p>{SHOWCASE[lang]['home_intro']}</p><a class="text-link" href="{'/showcase/' if lang=='es' else '/en/showcase/'}">{'Ver todas las demos' if lang=='es' else 'View all cases'} {ARROW}</a></div></div>{showcase_mosaic(lang, 'home')}<a class="home-case-teaser" href="{'/showcase/mesa-clara/' if lang=='es' else '/en/showcase/mesa-clara/'}"><img src="/assets/showcase/mesa-clara/restaurant.webp" alt="" width="1536" height="1024" loading="lazy"><span class="fictional-label">{RESTAURANT[lang]['label']}</span><div><small>{RESTAURANT[lang]['eyebrow']}</small><h3>Mesa Clara</h3><p>{RESTAURANT[lang]['short']}</p><b>{RESTAURANT[lang]['explore']} {ARROW}</b></div></a><a class="home-case-teaser invoice-teaser" href="{'/showcase/ladera-norte/' if lang=='es' else '/en/showcase/ladera-norte/'}"><img src="/assets/showcase/ladera-norte/finance-desk.webp" alt="" width="1536" height="1024" loading="lazy"><span class="fictional-label">{INVOICES[lang]['label']}</span><div><small>{INVOICES[lang]['eyebrow']}</small><h3>Ladera Norte</h3><p>{INVOICES[lang]['short']}</p><b>{INVOICES[lang]['explore']} {ARROW}</b></div></a><a class="home-case-teaser contractor-teaser" href="{'/showcase/cerrajeria-faro/' if lang=='es' else '/en/showcase/cerrajeria-faro/'}"><img src="/assets/showcase/cerrajeria-faro/door-assessment.webp" alt="" width="1536" height="1024" loading="lazy"><span class="fictional-label">{CONTRACTOR[lang]['label']}</span><div><small>{CONTRACTOR[lang]['eyebrow']}</small><h3>Cerrajería Faro</h3><p>{CONTRACTOR[lang]['short']}</p><b>{CONTRACTOR[lang]['explore']} {ARROW}</b></div></a></section>
-<section id="studio" class="section wrap about"><div class="portrait"><img src="/photo.jpg" alt="Alexis Santos" loading="lazy" width="600" height="700"><span>{t['abouttag']}</span></div><div class="about-copy"><h2>{t['about']}</h2><p>{t['abouttext']}</p><p>{t['abouttext2']}</p><a class="about-book" href="/grow/"><small>{t['booklabel']}</small><strong>Build It. Then Grow It.</strong><span>{t['bookdesc']}</span><b>{t['bookcta']} {ARROW}</b></a><div class="social"><a href="https://www.linkedin.com/in/asantosp/">LinkedIn {ARROW}</a><a href="https://github.com/alexissan">GitHub {ARROW}</a><a href="https://x.com/deepfirstsearch">X {ARROW}</a></div></div></section>
-<section id="contact" class="contact-section"><div class="wrap contact-grid"><div><h2>{t['contact']}</h2><p class="contact-intro">{t['contactintro']}</p><div class="direct-email"><span>{t['direct']}</span><a href="mailto:alexis.santos.perez@gmail.com">alexis.santos.perez@gmail.com {ARROW}</a></div></div><form id="brief-form"><div class="form-row"><label>{t['name']}<input name="name" autocomplete="name" required maxlength="100"></label><label>{t['business']}<input name="business" autocomplete="organization" maxlength="150"></label></div><label>{t['need']}<textarea name="message" rows="4" required maxlength="3000" placeholder="{t['placeholder']}"></textarea></label><button class="button" type="submit">{t['send']} {ARROW}</button><p class="form-note">{t['emailnote']}</p><p class="privacy-note">{t['privacy']}</p><p id="form-status" role="status"></p><noscript><p>{t['direct']}: <a href="mailto:alexis.santos.perez@gmail.com">alexis.santos.perez@gmail.com</a></p></noscript></form></div></section>
-</main><footer class="wrap footer"><div><a class="wordmark" href="{url}"><img src="/assets/studio/logo.svg" alt="AlexisSantos.dev" width="645" height="82"></a><p>{t['footer']}</p></div><span>© 2026 Alexis Santos</span><nav class="footer-links" aria-label="{'Más información' if lang=='es' else 'More information'}"><a href="{'/showcase/' if lang=='es' else '/en/showcase/'}">{SHOWCASE[lang]['nav']}</a><a href="{'/articles/' if lang=='es' else '/en/articles/'}">{'Artículos' if lang=='es' else 'Articles'}</a><a href="#top">{t['back']} ↑</a></nav></footer>
-<script type="application/json" id="contact-copy">{json.dumps({k:t[k] for k in ['subject','emailbody','status']},ensure_ascii=False)}</script>
-</body></html>'''
- target=ROOT/('index.html' if lang=='es' else 'en/index.html')
- target.parent.mkdir(parents=True, exist_ok=True)
- target.write_text(html)
+from personal import build_personal
+build_personal()
 
 for lang in ['es', 'en']:
     showcase_path = ROOT / ('showcase/index.html' if lang == 'es' else 'en/showcase/index.html')
@@ -508,8 +455,8 @@ for source in sorted((ROOT / 'articles').glob('*/index.html')):
     cover = next(source.parent.glob('cover.*'))
     entries.append((slug, title, description, '/articles/' + slug + '/' + cover.name))
     path = f'/en/articles/{slug}/'
-    head = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)} — AlexisSantos.dev</title><meta name="description" content="{escape(description, quote=True)}"><link rel="canonical" href="https://alexissantos.dev/articles/{slug}/"><meta property="og:title" content="{escape(title, quote=True)}"><meta property="og:type" content="article"><meta property="og:image" content="https://alexissantos.dev/articles/{slug}/{cover.name}"><link rel="icon" href="/assets/studio/favicon.svg"><link rel="stylesheet" href="/assets/studio/studio.css"><script src="/assets/studio/studio.js" defer></script></head>'''
-    page = f'{head}<body id="top"><a class="skip" href="#main">Skip to content</a>{english_header}<main id="main" class="reading-page wrap"><a class="text-link" href="/en/articles/">← All articles</a><article class="reading-article">{article}</article><div class="reading-end"><a class="text-link" href="/en/articles/">Explore more articles ↗</a><a class="text-link" href="/en/#contact">Talk about your project ↗</a></div></main>{english_footer}</body></html>'
+    head = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)} — AlexisSantos.dev</title><meta name="description" content="{escape(description, quote=True)}"><link rel="canonical" href="https://alexissantos.dev/articles/{slug}/"><meta property="og:title" content="{escape(title, quote=True)}"><meta property="og:type" content="article"><meta property="og:image" content="https://alexissantos.dev/articles/{slug}/{cover.name}"><link rel="icon" href="/assets/studio/favicon.svg"><link rel="stylesheet" href="/assets/studio/studio.css"><link rel="stylesheet" href="/assets/studio/personal.css"><script src="/assets/studio/studio.js" defer></script></head>'''
+    page = f'{head}<body id="top"><a class="skip" href="#main">Skip to content</a>{english_header}<main id="main" class="reading-page wrap"><a class="text-link" href="/en/articles/">← All articles</a><article class="reading-article">{article}</article><div class="reading-end"><a class="text-link" href="/en/articles/">Explore more articles ↗</a><a class="text-link" href="/work/">Talk about your project ↗</a></div></main>{english_footer}</body></html>'
     destination = ROOT / path.strip('/') / 'index.html'
     destination.parent.mkdir(parents=True, exist_ok=True)
     destination.write_text(page)
@@ -518,19 +465,19 @@ order = ['ios-claude-skills-open-source', 'building-is-the-easy-part', '6-apps-3
 entries.sort(key=lambda item: order.index(item[0]))
 for lang in ['es', 'en']:
     is_es = lang == 'es'
-    home_url = '/' if is_es else '/en/'
+    home_url = '/es/' if is_es else '/'
     archive_url = '/articles/' if is_es else '/en/articles/'
-    home = (ROOT / ('index.html' if is_es else 'en/index.html')).read_text()
+    home = (ROOT / ('es/index.html' if is_es else 'en/index.html')).read_text()
     header = re.search(r'<header class="header wrap">.*?</header>', home, re.S).group(0).replace('href="#', f'href="{home_url}#')
-    header = header.replace('href="/" lang="es"', 'href="/articles/" lang="es"').replace('href="/en/" lang="en"', 'href="/en/articles/" lang="en"')
+    header = header.replace('href="/es/" lang="es"', 'href="/articles/" lang="es"').replace('href="/" lang="en"', 'href="/en/articles/" lang="en"')
     footer = re.search(r'<footer class="wrap footer">.*?</footer>', home, re.S).group(0)
     cards = ''.join(f'<a class="article archive-card" href="{archive_url}{slug}/"><img src="{cover}" alt="" loading="lazy" width="600" height="338"><small>{"Artículo en inglés" if is_es else "Article"}</small><h2 lang="en">{escape(title)} ↗</h2></a>' for slug,title,description,cover in entries)
     title = 'Artículos' if is_es else 'Articles'
     intro = COPY[lang]['articleintro']
     back = 'Volver' if is_es else 'Back'
-    archive = f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} — AlexisSantos.dev</title><meta name="description" content="{intro}"><link rel="canonical" href="https://alexissantos.dev{archive_url}"><link rel="alternate" hreflang="es" href="https://alexissantos.dev/articles/"><link rel="alternate" hreflang="en" href="https://alexissantos.dev/en/articles/"><link rel="icon" href="/assets/studio/favicon.svg"><link rel="stylesheet" href="/assets/studio/studio.css"><script src="/assets/studio/studio.js" defer></script></head><body id="top"><a class="skip" href="#main">{COPY[lang]['skip']}</a>{header}<main id="main" class="wrap archive-page"><div class="archive-intro"><a class="text-link" href="{home_url}">← {back}</a><h1>{title}.</h1><p>{intro}</p></div><div class="article-grid">{cards}</div></main>{footer}</body></html>'''
+    archive = f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} — AlexisSantos.dev</title><meta name="description" content="{intro}"><link rel="canonical" href="https://alexissantos.dev{archive_url}"><link rel="alternate" hreflang="es" href="https://alexissantos.dev/articles/"><link rel="alternate" hreflang="en" href="https://alexissantos.dev/en/articles/"><link rel="icon" href="/assets/studio/favicon.svg"><link rel="stylesheet" href="/assets/studio/studio.css"><link rel="stylesheet" href="/assets/studio/personal.css"><script src="/assets/studio/studio.js" defer></script></head><body id="top"><a class="skip" href="#main">{COPY[lang]['skip']}</a>{header}<main id="main" class="wrap archive-page"><div class="archive-intro"><a class="text-link" href="{home_url}">← {back}</a><h1>{title}.</h1><p>{intro}</p></div><div class="article-grid">{cards}</div></main>{footer}</body></html>'''
     (ROOT / archive_url.strip('/') / 'index.html').write_text(archive)
 
-public_paths = ["/", "/en/", "/grow/", "/showcase/", "/en/showcase/", "/showcase/nexo-mantenimiento/", "/en/showcase/nexo-maintenance/", "/showcase/mesa-clara/", "/en/showcase/mesa-clara/", "/showcase/ladera-norte/", "/en/showcase/ladera-norte/", "/showcase/cerrajeria-faro/", "/en/showcase/cerrajeria-faro/", "/articles/", "/en/articles/"] + [f"/articles/{entry[0]}/" for entry in entries]
+public_paths = ["/es/", "/work/", "/es/work/", "/", "/en/", "/grow/", "/showcase/", "/en/showcase/", "/showcase/nexo-mantenimiento/", "/en/showcase/nexo-maintenance/", "/showcase/mesa-clara/", "/en/showcase/mesa-clara/", "/showcase/ladera-norte/", "/en/showcase/ladera-norte/", "/showcase/cerrajeria-faro/", "/en/showcase/cerrajeria-faro/", "/articles/", "/en/articles/"] + [f"/articles/{entry[0]}/" for entry in entries]
 sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(f"  <url><loc>https://alexissantos.dev{path}</loc></url>" for path in public_paths) + "\n</urlset>\n"
 (ROOT / "sitemap.xml").write_text(sitemap)

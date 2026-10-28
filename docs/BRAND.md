@@ -4,7 +4,7 @@ The reusable brand kit now lives in `brand/`. Start with `brand/README.md`, `bra
 
 ## Website implementation notes
 
-Build: python3 scripts/build-studio.py regenerates the Spanish and English consultancy pages. The website leads with AI integration and process automation; websites and apps are supporting delivery capabilities. Styles and behaviour live in assets/studio/. The contact form opens a mail draft; it does not send or store submissions. Existing articles and standalone app pages retain their original language and URLs.
+Build: `python3 scripts/build-studio.py` regenerates the public pages. `scripts/personal.py` builds the personal homepages and contracting pages. English is the default at `/`; Spanish is at `/es/`. `/en/` remains an English alias with a canonical link to `/`. The homepage features Alexis, selected writing and the Grow book. Contracting and fictional AI demos sit under `/work/` and `/es/work/`. Personal styles live in `assets/studio/personal.css`, with shared styles and menu behaviour in `assets/studio/`. Articles and the book retain their existing language and URLs. Contact opens an email app through a mailto link. No availability or client results are claimed. The older downloadable commercial brand materials are separate from the personal site design.
 
 Verification covers Spanish and English navigation and metadata, desktop and mobile layouts, product dialogs, mobile menu behaviour, contact validation, local routes and assets, JavaScript syntax, and whitespace checks.
 
