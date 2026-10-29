@@ -12,6 +12,10 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
+    if (url.pathname === '/ai-inbox' || url.pathname === '/ai-inbox/') {
+      return Response.redirect('https://inbox.alexissantos.dev/', 302);
+    }
+
     if (request.method === 'OPTIONS') {
       return new Response(null, {
         headers: {
